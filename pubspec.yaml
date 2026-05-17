@@ -1,0 +1,31 @@
+name: ai_study_assistant
+description: AI-powered study assistant with PDF upload, summarization, Q&A, and quiz generation.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.1
+
+  # HTTP requests to Anthropic API
+  http: ^1.2.0
+
+  # File picking (PDF + TXT)
+  file_picker: ^8.0.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
